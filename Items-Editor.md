@@ -41,7 +41,7 @@ The Armor Item Workspace is used to define armor items such as chestplates, shou
 - **Armor type**: specifies the type of armor, such as darkness, fire, physical, etc.
 - **Armor value**: indicates the amount of defense that the armor provides.
 
-### Armor Type Workspace
+### Armor Type
 The armor type indicates the type of damage that the armor can block. When defining an armor type, the armor value determines the amount of damage that will be reduced if the same type of armor is used.
 
 > For example, if an enemy casts a fireball spell that deals 50 damage, and the player is wearing armor with a Fire armor type and an armor value of 45, then the damage dealt by the opponent will be reduced by 45 because the damage type and armor type match.
