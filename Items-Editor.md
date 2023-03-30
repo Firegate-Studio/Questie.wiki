@@ -63,4 +63,9 @@ Similar to the weapon item, the consumable item also inherits its structure from
 
 - **Value**: the value associated with this consumable, which can be used to increase the character's health, apply status effects, and more.
 
-It's important to note that the item editor is designed to provide a flexible way to store item information. The stored data can be utilized as needed during item implementation. The editor only stores this data in the item database and does not affect how it's used in the game.
+> It's important to note that the item editor is designed to provide a flexible way to store item information. The stored data can be utilized as needed during item implementation. The editor only stores this data in the item database and does not affect how it's used in the game.
+
+## Special Item Workspace
+A special item is a unique object that does not fit into any of the previously defined categories. It can have the attributes of both a weapon and a material item, making it a versatile object. For instance, the **Dark Lord Ring** can provide damage reduction against dark magic like armor, function as a crafting material to create a powerful weapon, and there can only be one in the game. This merging of information from the armor and material items makes it a special item.
+
+The item inspector allows the special item to be a hybrid of each item category and treated as both. Enabling the `as...` checkmark lets the item function as that item. Additionally, it has a checkbox called `is_unique` that determines whether the item should be a one-of-a-kind object in the game. If checked, the player can possess only one instance of this item in their inventory.
