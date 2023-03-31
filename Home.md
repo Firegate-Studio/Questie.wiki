@@ -8,7 +8,7 @@ The Questie plugin is designed to simplify the process of creating in-game quest
 2. An **inventory system** that is easy to extend. Developers can use this system to keep track of in-game items and manage inventory-related tasks without needing to worry about the underlying code.
 3. A **quest editor** that makes it easy to create quests. Developers can use this editor to craft custom quests and manage quest-related tasks such as tracking progress and setting objectives. This feature helps to speed up the development process and ensures that quests are created efficiently.
 
-## Getting Started
+# Getting Started
 To begin using Questie, first download the repository from https://github.com/Firegate-Studio/Questie.git and copy the `questie ` folder located at `res://addons/questie` into your addons project folder.
 
 When you run your project for the first time, Questie will not be enabled by default. To enable it, follow these steps:
