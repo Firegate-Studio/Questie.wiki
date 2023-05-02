@@ -67,6 +67,16 @@ The Quest State block defines a rule where a quest must be at the state value de
 - **Failed**: The quest has failed and cannot be completed anymore
 - **Completed**: The quest has been completed successfully.
 
+## Constraint: Is Location
+This block defines a constraint rule where the player must be inside a specific location to pass to the trigger check.
+### Properties
+- **location**: the location itself
+- **category**: the location category/region
+
+> Note: to use this node you must have created a location using the location editor first.
+
+***
+
 ## Trigger: Get Item
 The **get item trigger** block checks if a specific item has been added to the player's inventory. If that is the case, this block attempts to activate the quest immediately.
 
@@ -79,4 +89,39 @@ To work properly, this block requires the following information:
 
 By utilizing the get Item trigger block, you can create quests that are activated when certain items are collected by the player. 
 
+## Trigger: Is Location
+This block defines a trigger rule where the player must be inside a specific location to activate the quest
+### Properties
+- **location**: the location itself
+- **category**: the location category/region
 
+> Note: to use this node you must have created a location using the location editor first.
+
+***
+
+## Task: Collect
+This block describes a quest task where the player must gather an X quantity of a specific item to complete the quest.
+### Properties
+- **Quantity**: the quantity of the item to collect
+- **Item**: the item type to collect
+- **Category**: the category of the item
+
+## Task: Go To
+this block describes a quest task where the player must go to a specific location to complete the quest
+### Properties
+- **Location**: The location itslef
+- **Category**: the location category/region
+
+***
+
+## Reward: Item
+This block is used to add to the player inventory a specific number of items when the quest is completed.
+### Properties
+- **Quantity**: the quantity of the item to collect
+- **Item**: the item type to collect
+- **Category**: the category of the item
+
+## Reward: Quest
+This block activates(Force activation) a specific quest regardless of any constraints or triggers to activate that quest.
+### Properties
+- **Quest**: the quest to activate
