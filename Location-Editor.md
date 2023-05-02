@@ -1,12 +1,9 @@
-# Location Editor
-The location editor allows you to create a number of categorized locations (regions) for use with the quest editor.
+# Questie Location Editor
+The Questie Location Editor is a tool designed to create and manage different locations for use with the Quest Editor. This editor allows you to create a variety of categories and locations to fit your game's world.
 
-- **Region**/**Category**: is the container for your locations.
-- **Location**: the location itself.
+## Categories and Locations
+Categories are used to group locations together based on a certain theme or purpose, while locations represent specific places within the game.
 
-> You can see a region as a container for all your locations. Following this logic, if we consider the container as a house, then the places will be the bedroom, the bathroom, the kitchen and so on.
-
-# Location Compiler
-In order to use the places created in the editor it is necessary to compile the objects in the database to generate the code necessary to make the `QuestieLocation` node work. You can do this by pressing the **compile button**.
-
+## Compiling Locations
+After creating and defining your locations, you must compile them to generate the necessary code for the `QuestieLocation` node to work. To compile your locations, simply click the `Compile` button.
 
