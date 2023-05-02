@@ -7,6 +7,7 @@ The Questie plugin is designed to simplify the process of creating in-game quest
 1. A comprehensive **item editor and database**, allowing developers to create and store all the necessary items required for the game. Items can be categorized as weapons, armors, consumables, materials, and specials, making it easier to manage them.
 2. An **inventory system** that is easy to extend. Developers can use this system to keep track of in-game items and manage inventory-related tasks without needing to worry about the underlying code.
 3. A **quest editor** that makes it easy to create quests. Developers can use this editor to craft custom quests and manage quest-related tasks such as tracking progress and setting objectives. This feature helps to speed up the development process and ensures that quests are created efficiently.
+4. A **location editor** that makes it easy to create and manage game locations. Developers can use this editor to craft custom locations for their game.
 
 # Getting Started
 To begin using Questie, first download the repository from https://github.com/Firegate-Studio/Questie.git and copy the `questie ` folder located at `res://addons/questie` into your addons project folder.
