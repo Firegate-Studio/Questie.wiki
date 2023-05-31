@@ -13,8 +13,6 @@ From the inspector, you can specify:
 - `get_id()`: get the character identifier as string
 - `get_data()`: try to get the `character data` - if none is found return `NULL`
 
----
-
 # How to create a new character
 1. Create a `QuestieCharacter` node
 2. add a `CollisionShape2D `node as child
