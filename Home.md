@@ -16,6 +16,9 @@ When you run your project for the first time, Questie will not be enabled by def
 
 1. Go to **project->project settings->plugins**
 2. Click the checkbox next to `questie ` to enable the plugin.
+3. create a new Inventory node and save it as new scene(.tscn)
+4. go to the settings editor and assign the inventory just created
+5. done
 
 If everything is set up correctly, you should see the Questie tab next to the asset library tab.
 
