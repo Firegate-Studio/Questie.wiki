@@ -12,6 +12,8 @@ From the inspector, you can specify:
 ## Methods
 - `get_id()`: get the character identifier as string
 - `get_data()`: try to get the `character data` - if none is found return `NULL`
+- `get_shop_data()`: try to get `shop data` - be sure to have checked `is vendor` paramenter via character editor
+- `get_loot_data()`: try to get `loot data` - be sure to have chekced `has loot` paramenter via character editor
 
 # How to create a new character
 1. Create a `QuestieCharacter` node
