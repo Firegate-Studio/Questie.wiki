@@ -17,14 +17,14 @@ When you run your project for the first time, Questie will not be enabled by def
 
 1. Go to **project->project settings->plugins**
 2. Click the checkbox next to `questie ` to enable the plugin.
-3. create a new Inventory node and save it as new scene(.tscn)
-4. go to the settings editor and assign the inventory just created
-5. done
+3. go to **project->project settings->autoloads**
+4. add `res://addons/questie/runtime/questie.gd`
+5. add `res://addons/questie/runtime/questie_events.gd`
+6. reload project
+7. create a new Inventory node and save it as new scene(.tscn)
+8. go to the settings editor and assign the inventory just created
+9. done
 
 If everything is set up correctly, you should see the Questie tab next to the asset library tab.
 
 > If Questie is not working as intended, you can try relaunching your application or reloading the project from project->reload project.
-
-Inside the **questie** folder, you will find two resource files: `quest-db.tres` and `item-db.tres`. These files should not be modified manually. Questie provides tools to interact with these items in a faster and more efficient way, so use these tools instead of modifying the files directly.
-
-> **Do not modify any files inside the questie folder for any reason. Doing so may cause you to lose your work**.
